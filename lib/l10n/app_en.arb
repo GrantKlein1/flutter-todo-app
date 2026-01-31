@@ -1,0 +1,59 @@
+{
+  "@@locale": "en",
+  "appTitle": "Todo App",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "todoApp": "Todo App",
+  "@todoApp": {
+    "description": "Todo App title in app bar"
+  },
+  "noTasksYet": "No tasks yet!\nTap + to add a task",
+  "@noTasksYet": {
+    "description": "Message shown when there are no tasks"
+  },
+  "noDueDate": "No due date",
+  "@noDueDate": {
+    "description": "Text shown when a task has no due date"
+  },
+  "addTask": "Add Task",
+  "@addTask": {
+    "description": "Tooltip for add task button"
+  },
+  "newTask": "New Task",
+  "@newTask": {
+    "description": "Title for new task page"
+  },
+  "taskTitle": "Task Title",
+  "@taskTitle": {
+    "description": "Label for task title input field"
+  },
+  "enterTaskTitle": "Enter task title",
+  "@enterTaskTitle": {
+    "description": "Hint text for task title input"
+  },
+  "dueDateOptional": "Due Date (Optional)",
+  "@dueDateOptional": {
+    "description": "Label for due date section"
+  },
+  "noDueDateSelected": "No due date selected",
+  "@noDueDateSelected": {
+    "description": "Text shown when no due date is selected"
+  },
+  "clearDate": "Clear date",
+  "@clearDate": {
+    "description": "Tooltip for clear date button"
+  },
+  "selectDate": "Select Date",
+  "@selectDate": {
+    "description": "Button text to select a date"
+  },
+  "saveTask": "Save Task",
+  "@saveTask": {
+    "description": "Button text to save a task"
+  },
+  "pleaseEnterTaskTitle": "Please enter a task title",
+  "@pleaseEnterTaskTitle": {
+    "description": "Error message when task title is empty"
+  }
+}

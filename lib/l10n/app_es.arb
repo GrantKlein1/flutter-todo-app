@@ -1,0 +1,17 @@
+{
+  "@@locale": "es",
+  "appTitle": "Todo App",
+  "todoApp": "Todo App",
+  "noTasksYet": "¡Aún no hay tareas!\nToca + para agregar una tarea",
+  "noDueDate": "Sin fecha límite",
+  "addTask": "Agregar Tarea",
+  "newTask": "Nueva Tarea",
+  "taskTitle": "Título de la Tarea",
+  "enterTaskTitle": "Ingrese el título de la tarea",
+  "dueDateOptional": "Fecha Límite (Opcional)",
+  "noDueDateSelected": "No se ha seleccionado fecha límite",
+  "clearDate": "Borrar fecha",
+  "selectDate": "Seleccionar Fecha",
+  "saveTask": "Guardar Tarea",
+  "pleaseEnterTaskTitle": "Por favor ingrese un título para la tarea"
+}
