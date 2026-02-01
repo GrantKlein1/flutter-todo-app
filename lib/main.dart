@@ -3,6 +3,9 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'l10n/app_localizations.dart';
 import 'pages/home_page.dart';
 
+//Time estimate: 1.5hrs
+//Actual time: 2hrs (a good amount of time spent on fixing/getting Android emulator to work)
+
 void main() {
   runApp(const MyApp());
 }
